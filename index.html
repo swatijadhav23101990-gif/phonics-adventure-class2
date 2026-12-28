@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#563bab">
 <title>Phonics Adventure · Class 2</title>
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to learning</a>
@@ -15,6 +15,7 @@
     <span class="grade">CLASS 2 · ENGLISH</span>
     <nav aria-label="Main navigation">
       <button class="nav active" data-view="home"><span>🗺️</span> Learning map</button>
+      <button class="nav" data-view="studio"><span>🎧</span> Sound studio</button>
       <button class="nav" data-view="games"><span>🎮</span> Game arcade</button>
       <button class="nav" data-view="read"><span>📖</span> Story corner</button>
       <button class="nav" data-view="review"><span>💡</span> Practice again</button>
@@ -29,7 +30,11 @@
     <div class="feedback-toast" id="toast" role="status" aria-live="polite"></div>
   </main>
 </div>
-<dialog id="settings"><form method="dialog" class="settings-inner"><button class="close" aria-label="Close settings">×</button><h2>Parent & settings</h2><p>Practice is saved only in this browser. No account or personal information is needed.</p><label for="voiceRate">Speech speed <strong id="rateValue">Slow</strong></label><input type="range" min="0.65" max="1.05" step="0.05" id="voiceRate"><label for="goalInput">Daily correct-answer goal</label><select id="goalInput"><option value="5">5 answers</option><option value="10">10 answers</option><option value="15">15 answers</option><option value="20">20 answers</option></select><p class="muted">Speech uses the English voice available on your device. A parent can read aloud if audio is unavailable. Sounds are taught using example words rather than misleading spoken letter names.</p><button class="secondary" type="button" id="exportBtn">Save progress report</button><button class="danger" type="button" id="resetBtn">Reset progress</button><button class="primary" value="done">Done</button></form></dialog>
-<script src="content.js?v=2"></script>
-<script src="app.js?v=2"></script>
+<dialog id="settings"><form method="dialog" class="settings-inner"><button class="close" aria-label="Close settings">×</button><h2>Parent & settings</h2><p>Practice is saved only in this browser. No account or personal information is needed.</p><label for="voiceRate">Speech speed <strong id="rateValue">Slow</strong></label><input type="range" min="0.65" max="1.05" step="0.05" id="voiceRate"><label for="goalInput">Daily correct-answer goal</label><select id="goalInput"><option value="5">5 answers</option><option value="10">10 answers</option><option value="15">15 answers</option><option value="20">20 answers</option></select><label for="audioAuto">Automatically play listening questions</label><select id="audioAuto"><option value="on">On</option><option value="off">Off — tap the speaker</option></select><label for="voiceSource">Pronunciation voice</label><select id="voiceSource"><option value="bundled">Built-in English audio</option><option value="device">Device English voice (if available)</option></select><p class="muted">Built-in synthetic US English clips play even when the device has no English speech-synthesis voice. Device voice can use Indian or UK English if available. Example words teach sounds in context.</p><button class="secondary" type="button" id="exportBtn">Save progress report</button><button class="danger" type="button" id="resetBtn">Reset progress</button><button class="primary" value="done">Done</button></form></dialog>
+<script src="content.js?v=3"></script>
+<script src="expansion.js?v=3"></script>
+<script src="audio-index.js?v=3"></script>
+<script src="audio-engine.js?v=3"></script>
+<script src="app.js?v=3"></script>
+<script src="studio.js?v=3"></script>
 </body></html>
