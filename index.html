@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#563bab">
+<title>Phonics Adventure · Class 2</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to learning</a>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#home"><span class="brand-icon">📚</span><span>Phonics<span class="brand-sub">Adventure</span></span></a>
+    <span class="grade">CLASS 2 · ENGLISH</span>
+    <nav aria-label="Main navigation">
+      <button class="nav active" data-view="home"><span>🗺️</span> Learning map</button>
+      <button class="nav" data-view="games"><span>🎮</span> Game arcade</button>
+      <button class="nav" data-view="read"><span>📖</span> Story corner</button>
+      <button class="nav" data-view="review"><span>💡</span> Practice again</button>
+      <button class="nav" data-view="progress"><span>🏆</span> My progress</button>
+    </nav>
+    <div class="side-note"><span class="tiny-owl">🦉</span><strong>Little steps, big words!</strong><p>Try 10 minutes of phonics every day.</p></div>
+    <div class="sidebar-bottom"><button id="settingsBtn" class="nav"><span>⚙️</span> Parent & settings</button><small>Learn at your own pace.</small></div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="topbar"><div class="mobile-brand">📚 Phonics Adventure</div><div class="breadcrumb" id="breadcrumb">Your learning adventure</div><div class="stats"><span class="pill" title="Stars earned" aria-label="Stars earned"><span>⭐</span><b id="starTotal">0</b></span><span class="pill streak" title="Days practised in a row"><span>🔥</span><b id="streakTotal">0</b><span class="streakword"> day streak</span></span><button class="sound-toggle" id="soundBtn" aria-label="Turn sound off" title="Sound on">🔊</button></div></header>
+    <div id="view" aria-live="off"></div>
+    <div class="feedback-toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+</div>
+<dialog id="settings"><form method="dialog" class="settings-inner"><button class="close" aria-label="Close settings">×</button><h2>Parent & settings</h2><p>Practice is saved only in this browser. No account or personal information is needed.</p><label for="voiceRate">Speech speed <strong id="rateValue">Slow</strong></label><input type="range" min="0.65" max="1.05" step="0.05" id="voiceRate"><label for="goalInput">Daily correct-answer goal</label><select id="goalInput"><option value="5">5 answers</option><option value="10">10 answers</option><option value="15">15 answers</option><option value="20">20 answers</option></select><p class="muted">Speech uses the English voice available on your device. A parent can read aloud if audio is unavailable. Sounds are taught using example words rather than misleading spoken letter names.</p><button class="secondary" type="button" id="exportBtn">Save progress report</button><button class="danger" type="button" id="resetBtn">Reset progress</button><button class="primary" value="done">Done</button></form></dialog>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body></html>
