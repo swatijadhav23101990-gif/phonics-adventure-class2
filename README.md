@@ -6,8 +6,8 @@ An original browser-based English phonics playground for second-standard learner
 
 Once GitHub Pages is enabled, open the published website. Alternatively open `index.html` locally or serve the repository with any static HTTP server.
 
-- 12 progressive levels: letter sounds, short vowels and CVC words, digraphs, blends, magic E, vowel teams, R-controlled vowels, additional vowel sounds, silent letters, syllables, word endings, common/tricky words.
-- 10 arcade games, 6 original short reading passages with comprehension checks, and 8-question level challenges.
+- 12 progressive levels (200 word examples): letter sounds, short vowels and CVC words, digraphs, blends, magic E, vowel teams, R-controlled vowels, additional vowel sounds, silent letters, syllables, word endings, common/tricky words.
+- 11 arcade games, 6 original short reading passages with comprehension checks, and 8-question level challenges.
 - Individualised retry list: a word that needed help is saved for review and is cleared on a first-try success.
 - Earn stars, level ratings and badges; review first-try accuracy; download a CSV parent progress report.
 
