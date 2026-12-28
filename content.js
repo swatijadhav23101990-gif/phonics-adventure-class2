@@ -1,7 +1,7 @@
 /* Original Class 2 phonics practice content. Each word: spelling, picture cue, grapheme chunks, focus spelling. */
 const level = (id,title,icon,tint,desc,rule,rows) => ({id,title,icon,tint,desc,rule,words:rows.trim().split('\n').map(row=>{const [word,pic,chunks,focus]=row.split('|');return {word,pic,chunks:chunks.split(' '),focus,level:id}})});
 const LEVELS=[
-level(1,'Letter sounds','Aa','#e6deff','Hear and spot beginning sounds.','Letters represent sounds. Say each example word slowly and listen to its first sound. M in moon, S in sun, and T in tap are different starting sounds.',`
+level(1,'Letter sounds','Aa','#e6deff','Hear and spot beginning sounds.','Letters represent sounds. Say each word slowly and listen for the focus letter. M in moon, S in sun, and T in tap begin with different sounds. X in box represents two sounds together at the end.',`
 sun|☀️|s u n|s
 moon|🌙|m oo n|m
 fish|🐟|f i sh|f
@@ -19,6 +19,15 @@ rug|🟫|r u g|r
 tent|⛺|t e n t|t
 van|🚐|v a n|v
 zoo|🦒|z oo|z
+egg|🥚|e gg|e
+goat|🐐|g oa t|g
+ink|🖋️|i n k|i
+octopus|🐙|oc to pus|o
+queen|👑|qu ee n|qu
+umbrella|☂️|um bre lla|u
+web|🕸️|w e b|w
+yak|🐂|y a k|y
+box|📦|b o x|x
 `),
 level(2,'Short vowels & CVC','🐱','#ffead7','Blend three sounds: c-a-t.','A CVC word has a consonant, vowel and consonant. Use the short vowel sound as in cat, bed, pig, pot and sun. Stretch the sounds, then blend them together.',`
 cat|🐱|c a t|a
@@ -222,6 +231,9 @@ const RHYMES=[
 ['cat','hat','cup','dog','sun'],['bed','red','pig','map','fish'],['pig','wig','pen','box','hat'],['dog','log','bat','bee','rain'],['sun','fun','boat','leg','tree'],['cake','lake','book','moon','ship'],['kite','light','cat','coat','bed'],['home','comb','hat','rain','tree'],['rain','train','fish','frog','sun'],['bee','tree','cat','boat','crown'],['boat','goat','bird','cat','bee'],['star','car','chair','pen','foot'],['moon','spoon','book','house','bed'],['toy','boy','cup','red','fish'],['cow','now','snow','chair','bee'],['book','look','moon','bee','sun'],['shell','bell','ship','rain','car'],['chair','bear','bird','coat','cat'],['night','light','rain','foot','tree'],['blue','shoe','frog','cat','bed'],['park','dark','bird','boat','cup'],['fox','box','fish','cat','bee'],['feet','seat','rain','moon','car'],['day','play','boat','duck','bed']];
 const SYLLABLES=[
 ['cat','🐱',1,'cat'],['moon','🌙',1,'moon'],['train','🚆',1,'train'],['fish','🐟',1,'fish'],['chair','🪑',1,'chair'],['rabbit','🐇',2,'rab-bit'],['tiger','🐅',2,'ti-ger'],['pencil','✏️',2,'pen-cil'],['sunset','🌅',2,'sun-set'],['rocket','🚀',2,'rock-et'],['garden','🌷',2,'gar-den'],['carrot','🥕',2,'car-rot'],['rainbow','🌈',2,'rain-bow'],['banana','🍌',3,'ba-na-na'],['elephant','🐘',3,'el-e-phant'],['butterfly','🦋',3,'but-ter-fly'],['tomato','🍅',3,'to-ma-to'],['computer','💻',3,'com-pu-ter'],['umbrella','☂️',3,'um-brel-la'],['watermelon','🍉',4,'wa-ter-mel-on'],['helicopter','🚁',4,'hel-i-cop-ter'],['caterpillar','🐛',4,'cat-er-pil-lar']];
+const FIRST_SOUNDS=[
+['sun','☀️','sock','cat','moon','fish'],['moon','🌙','map','sun','dog','hat'],['fish','🐟','fork','hen','ball','pig'],['cat','🐱','cup','dog','hat','van'],['dog','🐶','duck','fish','kite','sun'],['ball','⚽','bed','cat','sun','hat'],['hat','🧢','hen','jam','van','pig'],['jam','🍓','jet','box','fish','moon'],['kite','🪁','king','pen','dog','sun'],['leaf','🍃','log','fish','hat','map'],['nest','🪺','net','pig','box','cat'],['pig','🐷','pen','hen','jam','dog'],['rug','🟫','rain','cat','van','map'],['tent','⛺','tap','sun','bed','cup'],['van','🚐','vest','pig','map','dog'],['goat','🐐','gate','jam','hat','cup'],['web','🕸️','wet','dog','cat','moon'],['yak','🐂','yes','sun','pig','van'],
+];
 const SENTENCES=[
 ['I can see a ___ in the sky.','sun','cup','pen','shoe'],['The ___ swims in the pond.','duck','hat','kite','chair'],['We read a ___ at school.','book','boat','cake','shoe'],['She rides her ___ to the park.','bike','bird','fish','bed'],['A ___ has a long trunk.','elephant','tiger','rabbit','frog'],['I put my ___ on my head.','hat','sock','shoe','glove'],['We use a ___ to write.','pencil','plate','lamp','drum'],['The ___ is full of stars.','sky','box','cup','bag'],['The ___ says moo.','cow','dog','cat','hen'],['We wear a ___ when it is cold.','coat','pen','spoon','coin'],['The ___ makes honey.','bee','goat','frog','fish'],['The ___ has four wheels.','car','boat','kite','bird'],['I cut paper with ___.','scissors','crayons','pencils','books'],['He is ___ a ball.','kicking','drinking','reading','sleeping'],['We can see snow in ___.','winter','summer','spring','autumn']];
 const STORIES=[
@@ -233,6 +245,7 @@ const STORIES=[
 {title:'The Lost Book',icon:'📚',focus:'Common and tricky words',text:'Ravi could not find his book. He said, “Where could it be?” His sister came to help. They looked under the table because Ravi had left his bag there. The book was inside the bag. Ravi said thank you.',highlight:['could','said','Where','came','They','because','was','the'],questions:[['What was Ravi looking for?','His book','His pen','His hat'],['Who helped Ravi?','His sister','His teacher','His friend'],['Where was the book?','Inside the bag','On the table','Under the bed']]}
 ];
 const GAMES=[
+{id:'initial',title:'First Sound Match',icon:'👂',tint:'#d4ecff',desc:'Find a word with the same beginning sound.'},
 {id:'listen',title:'Sound Safari',icon:'🦁',tint:'#e6deff',desc:'Listen to a word and choose its spelling.'},
 {id:'picture',title:'Picture Detective',icon:'🔍',tint:'#d6f3e7',desc:'Match a picture clue to the right word.'},
 {id:'build',title:'Word Builder',icon:'🧱',tint:'#ffead7',desc:'Join letter tiles to build the spoken word.'},
