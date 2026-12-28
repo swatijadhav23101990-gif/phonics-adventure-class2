@@ -4,7 +4,7 @@ An original browser-based English phonics playground for second-standard learner
 
 ## Play
 
-Once GitHub Pages is enabled, open the published website. Alternatively open `index.html` locally or serve the repository with any static HTTP server.
+[Open the live Phonics Adventure website](https://swatijadhav23101990-gif.github.io/phonics-adventure-class2/). Alternatively open `index.html` locally or serve the repository with any static HTTP server.
 
 - 12 progressive levels (200 word examples): letter sounds, short vowels and CVC words, digraphs, blends, magic E, vowel teams, R-controlled vowels, additional vowel sounds, silent letters, syllables, word endings, common/tricky words.
 - 11 arcade games, 6 original short reading passages with comprehension checks, and 8-question level challenges.
